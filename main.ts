@@ -100,7 +100,7 @@ if (pos > 0 || (buf.length > 0 && buf[buf.length - 1] !== 10)) {
     m = (m * 10 + head3) % 97;
     valid = m === 1 ? 1 : 0;
   }
-  out.push(ANSWERS[cc * 2 + valid]);
+  out.push(ANSWERS[(pos < 2 ? XX : cc) * 2 + valid]);
 }
 
 mkdirSync(outDir, { recursive: true });
